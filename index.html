@@ -1,0 +1,162 @@
+</body>
+
+
+    <section id="loyihalar" class="projects-section" style="display:none; margin-top:3rem;">
+        <h2 class="projects-title">Loyihalarim</h2>
+        <p class="projects-desc">Salom! Quyida men ishlab chiqqan ba'zi veb loyihalarim bilan tanishishingiz mumkin. Har bir loyiha zamonaviy texnologiyalar asosida, mijoz ehtiyojlari va foydalanuvchi qulayligiga e'tibor qaratilgan holda yaratilgan.</p>
+        <ul class="projects-list">
+            <li><span class="project-icon" style="color:#f87171;">🚀</span> <strong>Korporativ veb sayt</strong> — Kompaniya uchun zamonaviy, mobilga mos va tez ishlaydigan veb sayt. <span class="project-tech">Texnologiyalar: HTML, CSS, JavaScript</span></li>
+            <li><span class="project-icon" style="color:#60a5fa;">📱</span> <strong>Portfolio sayt</strong> — Shaxsiy brend uchun minimalist va interaktiv portfolio sayt. <span class="project-tech">Texnologiyalar: HTML, CSS, React</span></li>
+            <li><span class="project-icon" style="color:#a78bfa;">🤖</span> <strong>AI Chatbot integratsiyasi</strong> — Veb saytga sun'iy intellekt asosidagi chatbot qo‘shish. <span class="project-tech">Texnologiyalar: JavaScript, Python (AI), API</span></li>
+        </ul>
+        <p class="projects-note">Barcha loyihalarimda tezlik, xavfsizlik va zamonaviy dizayn asosiy o‘rinda turadi. Ko‘proq ma'lumot yoki demo uchun <a href="#aloqa">aloqa</a> bo‘limi orqali bog‘lanishingiz mumkin.</p>
+    </section>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zamonaviy veb-saytlar, AI çözümler va frontend dasturlash. Hursidbek bilan biznesingiz uchun tez, xavfsiz va zamonaviy web loyihalar.">
+    <title>Zamonaviy veb-saytlar va aqlli AI yechimlar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Hursidbek</div>
+        <ul class="nav-links">
+            <li><a href="#">Asosiy</a></li>
+            <li><a href="#xizmatlar">Xizmatlar</a></li>
+            <li><a href="#loyihalar">Loyihalar</a></li>
+            <li><a href="#haqida">Men haqimda</a></li>
+            <li><a href="#aloqa" id="contact-link">Aloqa</a></li>
+        </ul>
+        <button id="open-offer-modal" class="btn-primary" type="button">Taklif olish</button>
+        <!-- Taklif olish Modal -->
+        <div id="offer-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.5); z-index:10000; justify-content:center; align-items:center;">
+            <div style="background:#18192a; padding:2rem 1.5rem; border-radius:12px; min-width:320px; max-width:90vw; box-shadow:0 8px 32px rgba(0,0,0,0.25); position:relative;">
+                <button id="close-offer-modal" style="position:absolute; top:12px; right:16px; background:none; border:none; color:#fff; font-size:1.5rem; cursor:pointer;">&times;</button>
+                <h2 style="margin-top:0; color:#fff;">Taklif yuborish</h2>
+                <form id="offer-form">
+                    <label for="offer-message" style="color:#fff;">Taklif matni:</label><br>
+                    <textarea id="offer-message" name="offer-message" rows="4" style="width:100%; margin-bottom:1rem; border-radius:6px; border:1px solid #444; padding:8px;"></textarea><br>
+                    <label for="offer-phone" style="color:#fff;">Telefon raqami:</label><br>
+                    <input id="offer-phone" name="offer-phone" type="tel" placeholder="99 123 45 67" style="width:100%; margin-bottom:1rem; border-radius:6px; border:1px solid #444; padding:8px;" required><br>
+                    <button type="submit" class="btn-primary" style="width:100%;">Yuborish</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Frontend Developer & AI Enthusiast</span>
+            <h1><span class="highlight">Zamonaviy</span> veb-saytlar<br>va aqlli <span class="ai">AI</span> yechimlar</h1>
+            <p>Men biznesingiz uchun tezkor, xavfsiz va foydalanuvchi qulay veb-saytlar hamda AI integratsiyalar yarataman.</p>
+            <div class="hero-buttons">
+                <a href="#aloqa" class="btn-primary">Loyiha boshlash</a>
+                <a href="#loyihalar" class="btn-secondary">Mening ishlarim</a>
+            </div>
+        </div>
+    </header>
+    <!-- Hero altına GIF -->
+    <div style="display:flex; justify-content:center; margin:32px 0 0 0;">
+        <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer GIF" style="max-width:320px; width:100%; border-radius:12px; box-shadow:0 4px 24px rgba(0,0,0,0.12);">
+    </div>
+    <!-- Yazılım Dilleri İkonları -->
+    <div class="tech-icons" style="display:flex; gap:24px; justify-content:center; align-items:center; margin:32px 0 0 0;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" style="width:48px; height:48px;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" style="width:48px; height:48px;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" style="width:48px; height:48px;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" style="width:48px; height:48px;">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" style="width:48px; height:48px;">
+    </div>
+    <section id="xizmatlar" class="services-section" style="display:none;">
+        <h2>Xizmatlarim</h2>
+        <ul class="services-list">
+            <li><strong>0'dan loyiha ishlab chiqish:</strong> G'oya va dizayndan to'liq funksional veb-sayt yoki ilovalar.</li>
+            <li><strong>Veb-sayt yaratish:</strong> Korporativ, shaxsiy va portfolyo saytlar.</li>
+            <li><strong>Veb ilovalar:</strong> Interaktiv va zamonaviy web-app loyihalari.</li>
+            <li><strong>AI integratsiyasi:</strong> Chatbot, avtomatik javob tizimi va aqlli xizmat            http://SENIN_IP_ADRESIN:8000lar qo'shish.</li>
+            <li><strong>Sayt optimizatsiyasi:</strong> Tezlik va SEO uchun to'liq optimizatsiya.</li>
+            <li><strong>Texnik yordam:</strong> Loyihadan so'ng ham doimiy qo'llab-quvvatlash va maslahatlar.</li>
+        </ul>
+    </section>
+    <section id="haqida" class="about-section" style="display:none;">
+        <h2>Men haqimda</h2>
+        <p>Salom! Men Hursidbek — frontend dasturchi va AI integratsiya bilan shug‘ullanuvchi developer.</p>
+        <p>Men bizneslar uchun zamonaviy, tezkor va foydalanuvchi qulay veb-saytlar yarataman. Har bir loyiha nafaqat chiroyli ko‘rinishda, balki mijoz olib keladigan darajada samarali bo‘lishiga e’tibor beraman.</p>
+        <p>Frontend texnologiyalar (HTML, CSS, JavaScript, React) bilan ishlayman va saytlaringizga AI (chatbot, aqlli tizimlar) qo‘shib, ularni yanada kuchli qilaman.</p>
+        <p>Maqsadim — mijozlarimga ishonchli, tez va sifatli xizmat ko‘rsatish hamda ularning biznesini rivojlantirishga yordam berish.</p>
+        <p>Kichik va o‘rta darajadagi veb loyihalar yaratib, mijozlar uchun samarali yechimlar ishlab chiqaman.</p>
+        <p>Veb saytlar yaratish bilan birga, AI integratsiya (chatbot, avtomatik javob tizimi) orqali loyihalarni yanada samarali qilaman.</p>
+        <ul>
+            <li>🚀 Tez va sifatli ish</li>
+            <li>📱 Mobilga mos dizayn</li>
+            <li>🤖 AI integratsiya imkoniyati</li>
+            <li>⏱️ Har doim aloqada</li>
+        </ul>
+    </section>
+    <!-- Aloqa (İletişim) Bölümü -->
+    <section id="aloqa" class="contact-section" style="display:none; margin-top:3rem;">
+        <h2 class="contact-title">Aloqa</h2>
+        <div style="display:flex; gap:16px; flex-wrap:wrap; margin-top:1.5rem;">
+            <a href="https://wa.me/905436440630?text=Salom,%20loyiha%20boshlamoqchiman" target="_blank" class="btn-primary" style="background:#25D366; color:#fff; min-width:180px; text-align:center;">💬 WhatsApp</a>
+            <a href="https://t.me/xurshidbek_066" target="_blank" class="btn-primary" style="background:#229ED9; color:#fff; min-width:180px; text-align:center;">💬 Telegram</a>
+            <a href="https://instagram.com/xurshidbek_06" target="_blank" class="btn-primary" style="background:#E4405F; color:#fff; min-width:180px; text-align:center;">📸 Instagram</a>
+        </div>
+    </section>
+    <script>
+        // Taklif olish modal açma/kapama
+        const offerModal = document.getElementById('offer-modal');
+        const openOfferBtn = document.getElementById('open-offer-modal');
+        const closeOfferBtn = document.getElementById('close-offer-modal');
+        openOfferBtn.addEventListener('click', () => {
+            offerModal.style.display = 'flex';
+        });
+        closeOfferBtn.addEventListener('click', () => {
+            offerModal.style.display = 'none';
+        });
+        offerModal.addEventListener('click', (e) => {
+            if (e.target === offerModal) offerModal.style.display = 'none';
+        });
+
+        // Form submit işlemi (şimdilik sadece kapatıyor, backend yok)
+        document.getElementById('offer-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            offerModal.style.display = 'none';
+            alert('Taklifingiz yuborildi!');
+            this.reset();
+        });
+    // Menüde bölümler için göster/gizle
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            // Tüm bölümleri gizle
+            document.querySelector('.hero').style.display = 'none';
+            document.querySelector('.about-section').style.display = 'none';
+            document.querySelector('.services-section').style.display = 'none';
+            document.querySelector('.projects-section').style.display = 'none';
+            document.querySelector('.contact-section').style.display = 'none';
+            if (href === '#haqida') {
+                e.preventDefault();
+                document.querySelector('.about-section').style.display = 'block';
+            } else if (href === '#xizmatlar') {
+                e.preventDefault();
+                document.querySelector('.services-section').style.display = 'block';
+            } else if (href === '#loyihalar') {
+                e.preventDefault();
+                document.querySelector('.projects-section').style.display = 'block';
+            } else if (href === '#aloqa') {
+                e.preventDefault();
+                document.querySelector('.contact-section').style.display = 'block';
+            } else {
+                document.querySelector('.hero').style.display = 'flex';
+            }
+        });
+    });
+
+    // ...existing code...
+    </script>
+</body>
+</html>
